@@ -14,17 +14,17 @@ After this step, you will receive an Excel file containing the full purchase lis
 
 # Excel file columns
 
-| Column      | Description                                 |
-|-------------|---------------------------------------------|
-| Date        |                                             |
-| Time        |                                             |
-| Amount      | Negative for outcomes, positive for incomes |
-| MCC         | [List](https://mcc-codes.ru/)               |
-| Category    |                                             |
-| Merchant    |                                             |
-| Cashback    |                                             |
-| Bank        |                                             |
-| Card number |                                             |
+| Column      | Description                                                                                             |
+|-------------|---------------------------------------------------------------------------------------------------------|
+| Date        |                                                                                                         |
+| Time        |                                                                                                         |
+| Amount      | Negative for outcomes, positive for incomes                                                             |
+| MCC         | [List](https://mcc-codes.ru/)                                                                           |
+| Category    | [Mapping MCC -> Category](https://cdn1.ozone.ru/s3/ob-landing/static/docs/ecom/products/mcc-codes-9.pdf)|
+| Merchant    |                                                                                                         |
+| Cashback    |                                                                                                         |
+| Bank        |                                                                                                         |
+| Card number |                                                                                                         |
 
 # Technical stack
 
